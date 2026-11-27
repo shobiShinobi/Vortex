@@ -1,44 +1,8 @@
-# Python
 __pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-.venv/
+*.pyc
 venv/
-env/
-*.egg-info/
-.eggs/
-dist/
-build/
-
-# Test / coverage
-.pytest_cache/
-.coverage
-htmlcov/
-.mypy_cache/
-
-# IDE / OS
-.idea/
-.vscode/
-*.swp
-.DS_Store
-Thumbs.db
-
-# Local data and models
+.venv/
+cache/
 data/
-datasets/
-*.pkl
-*.joblib
-models/
-*.pt
-*.onnx
-
-# Stego outputs / temp images
-output/
-tmp/
-*.stego.png
-
-# Env secrets
-.env
-.env.*
+recovered/
+.pytest_cache/
